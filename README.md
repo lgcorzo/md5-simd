@@ -14,7 +14,7 @@ Maintained fork of [minio/md5-simd](https://github.com/minio/md5-simd). It appli
 ## 🛡️ Dark Gravity Factory: Technological Sovereignty & Security Rationale
 
 ### 1. Architectural Role in Dark Gravity
-In the **Dark Gravity Autonomous CA/CD Software Factory (V7.2 / V7.3)**, AVX-512 and AVX2 hardware-accelerated parallel MD5 hashing engine enabling up to 8x throughput for mass artifact validation in Dark Gravity.
+In the **Dark Gravity Autonomous CA/CD Software Factory**, AVX-512 and AVX2 hardware-accelerated parallel MD5 hashing engine enabling up to 8x throughput for mass artifact validation in Dark Gravity.
 
 ### 2. Supply-Chain Sovereignty & Independent Maintenance
 - **Insulation from Upstream License Closures:** When upstream open-source projects close distributions or alter licensing terms, Dark Gravity maintains **semantic mirrors and patched forks** to reduce dependency on upstream commercial distribution shifts.
